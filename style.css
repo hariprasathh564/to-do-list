@@ -1,0 +1,16 @@
+body{
+    text-align: center;
+ 
+    background-image: url("./asset/360_F_1596279689_ax4f1NVZpvK0Mb2c95gGIOGMRICHZS0N.jpg");
+    background-size: cover;
+}
+h1{
+    font-size: 90px;
+}
+
+#enterId{
+    padding: 10px;
+}
+#addId{
+    padding: 10px;
+}
